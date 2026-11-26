@@ -1,6 +1,6 @@
 # Hey there! 👋 I'm Kashan Ghori
 
-### 💻 Software Engineer | Frontend Development | Python (Learning)
+### 💻 Software Engineer | Frontend Developer | Python (Learner)
 
 I'm a Software Engineer passionate about building responsive, user-friendly web applications and turning ideas into practical digital solutions.
 
