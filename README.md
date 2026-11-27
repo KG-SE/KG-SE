@@ -68,7 +68,7 @@ Check out my repositories below to explore my projects, source code, screenshots
 ### 🤝 Let's Connect!
 
 - 🌐 **Portfolio:** [Visit My Portfolio](https://portfolio-tau-umber-17.vercel.app)
-- 💼 **LinkedIn:** [Connect with Me](https://www.linkedin.com/in/kashan-ghori-9b50b43b)
+- 💼 **LinkedIn:** [Connect with Me](https://www.linkedin.com/in/kashan-ghori-9b50b43b4/)
 - 🐙 **GitHub:** [Explore My Projects](https://github.com/KG-SE)
 
 ---
