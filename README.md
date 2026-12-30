@@ -1,10 +1,10 @@
 # Hey there! 👋 I'm Kashan Ghori
 
-### 💻 Software Engineer | Frontend Developer | Python (Learner)
+### 💻 Software Engineer | Frontend Developer | Python (Fundamentals)
 
 I'm a Software Engineer passionate about building responsive, user-friendly web applications and turning ideas into practical digital solutions.
 
-My primary focus is **Frontend Development**, where I work with modern web technologies to create engaging user experiences. I'm also expanding my programming skills by currently learning **Python** and strengthening my problem-solving abilities through hands-on practice and projects.
+My primary focus is **Frontend Development**, where I work with modern web technologies to create engaging user experiences. I'm also strengthening **Python** programming skills and my problem-solving abilities through hands-on practice and practical projects.
 
 Beyond development, I have professional experience in **Sales & Business Development** and **School Administration**, which has helped me build strong communication, client interaction, record management, and organizational skills.
 
@@ -19,9 +19,14 @@ Beyond development, I have professional experience in **Sales & Business Develop
 - React.js
 - Bootstrap
 
-**Programming & Tools**
-- Python (Currently Learning)
-- Git & GitHub
+**Programming**
+- Python (Fundamentals)
+
+**Tools**
+- Git
+- GitHub
+- vite
+- npm
 - VS Code
 
 **Professional Skills**
@@ -31,6 +36,7 @@ Beyond development, I have professional experience in **Sales & Business Develop
 - Administrative & Record Management
 - Team Collaboration
 - Client Relations
+- Attention to Detail
 
 ---
 
@@ -53,8 +59,7 @@ Beyond development, I have professional experience in **Sales & Business Develop
 
 - Building practical frontend projects.
 - Improving my React.js and JavaScript skills.
-- Learning Python and practicing programming concepts.
-- Strengthening logical thinking and problem-solving.
+- Strengthening python, logical thinking and problem-solving.
 - Exploring new technologies and development opportunities.
 
 ---
